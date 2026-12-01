@@ -129,7 +129,7 @@ h2 {
         top: 100%;
         width: 100%;
         flex-direction: column;
-        background-color: rgb(79, 118, 236);
+        background-color: rgb(79, 118, 236, 0.7);
         border-radius: 0 0 15px 15px;
         padding: 10px 0;
         text-align: center;
